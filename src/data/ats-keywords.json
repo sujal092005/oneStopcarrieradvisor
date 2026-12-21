@@ -1,0 +1,56 @@
+{
+  "technical_skills": {
+    "programming_languages": [
+      "Java", "Python", "JavaScript", "TypeScript", "C++", "C#", "Swift", "Kotlin", "Go", "Ruby",
+      "PHP", "Rust", "Scala", "Perl", "Objective-C", "Dart", "Lua", "MATLAB", "R", "SQL"
+    ],
+    "web_technologies": [
+      "React", "Angular", "Vue.js", "Next.js", "Node.js", "Express", "Django", "Flask", "Spring Boot",
+      "Laravel", "Ruby on Rails", "ASP.NET", "FastAPI", "Nuxt.js", "Gatsby", "Svelte", "Ember.js"
+    ],
+    "mobile_development": [
+      "React Native", "Flutter", "iOS", "Android", "Swift", "Kotlin", "Xamarin", "Ionic", "Cordova",
+      "Unity", "Xcode", "Android Studio", "Mobile Development", "App Development"
+    ],
+    "databases": [
+      "MySQL", "PostgreSQL", "MongoDB", "Redis", "Oracle", "SQLite", "Elasticsearch", "Cassandra",
+      "Firebase", "Supabase", "DynamoDB", "Neo4j", "Microsoft SQL Server", "MariaDB"
+    ],
+    "cloud_technologies": [
+      "AWS", "Azure", "Google Cloud", "Docker", "Kubernetes", "Terraform", "Ansible", "Jenkins",
+      "CI/CD", "DevOps", "Microservices", "Serverless", "Cloud Computing", "Containerization"
+    ],
+    "data_science": [
+      "Machine Learning", "Deep Learning", "TensorFlow", "PyTorch", "Scikit-learn", "Pandas", "NumPy",
+      "Data Analysis", "Data Science", "Artificial Intelligence", "NLP", "Computer Vision", "Big Data"
+    ],
+    "tools_technologies": [
+      "Git", "GitHub", "GitLab", "VS Code", "IntelliJ", "Eclipse", "Postman", "Figma", "Adobe XD",
+      "JIRA", "Slack", "Trello", "Confluence", "Linux", "Ubuntu", "Windows", "macOS"
+    ]
+  },
+  "soft_skills": [
+    "Communication", "Teamwork", "Leadership", "Problem Solving", "Critical Thinking", "Creativity",
+    "Adaptability", "Time Management", "Project Management", "Analytical Skills", "Attention to Detail",
+    "Collaboration", "Decision Making", "Conflict Resolution", "Negotiation", "Presentation Skills",
+    "Interpersonal Skills", "Work Ethic", "Initiative", "Flexibility", "Stress Management"
+  ],
+  "resume_sections": [
+    "Education", "Skills", "Experience", "Projects", "Certifications", "Achievements", "Summary",
+    "Objective", "About", "Contact", "Portfolio", "Publications", "Research", "Volunteer",
+    "Leadership", "Awards", "Languages", "Interests", "References"
+  ],
+  "action_verbs": [
+    "Developed", "Implemented", "Designed", "Created", "Built", "Managed", "Led", "Coordinated",
+    "Analyzed", "Optimized", "Improved", "Enhanced", "Reduced", "Increased", "Decreased",
+    "Streamlined", "Automated", "Integrated", "Deployed", "Maintained", "Supported", "Trained",
+    "Mentored", "Collaborated", "Partnered", "Negotiated", "Presented", "Documented", "Tested",
+    "Debugged", "Monitored", "Secured", "Scaled", "Refactored", "Migrated", "Upgraded", "Customized"
+  ],
+  "buzzwords": [
+    "Agile", "Scrum", "Kanban", "Waterfall", "DevOps", "CI/CD", "Microservices", "REST API",
+    "GraphQL", "Blockchain", "IoT", "AR/VR", "AI/ML", "Big Data", "Cloud Native", "Edge Computing",
+    "Quantum Computing", "5G", "Cybersecurity", "Zero Trust", "Digital Transformation", "Innovation",
+    "Startup", "Enterprise", "B2B", "B2C", "SaaS", "PaaS", "IaaS", "API", "SDK", "Framework"
+  ]
+}

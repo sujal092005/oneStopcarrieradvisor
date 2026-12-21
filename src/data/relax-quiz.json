@@ -1,0 +1,27 @@
+[
+  {
+    "id": "q1",
+    "question": "Which is best for describing your impact in a resume?",
+    "options": ["Vague responsibilities", "Action + Tool + Impact (numbers)", "Long paragraphs", "Only soft skills"],
+    "answerIndex": 1
+  },
+  {
+    "id": "q2",
+    "question": "What does STAR stand for in interview answers?",
+    "options": ["Skill, Task, Action, Result", "Situation, Task, Action, Result", "Story, Time, Answer, Review", "Speed, Technique, Accuracy, Rank"],
+    "answerIndex": 1
+  },
+  {
+    "id": "q3",
+    "question": "In a Pomodoro cycle, the usual focus block is…",
+    "options": ["5 minutes", "25 minutes", "60 minutes", "2 hours"],
+    "answerIndex": 1
+  },
+  {
+    "id": "q4",
+    "question": "Which helps most when debugging a tough issue?",
+    "options": ["Guessing", "Reproducing reliably", "Changing multiple things at once", "Avoiding logs"],
+    "answerIndex": 1
+  }
+]
+

@@ -1,0 +1,53 @@
+[
+  {
+    "id": "frontend",
+    "title": "Frontend Developer",
+    "keywords": ["frontend", "react", "web developer", "ui"],
+    "steps": [
+      { "title": "HTML + CSS foundations", "detail": "Semantic HTML, Flexbox/Grid, responsive design, accessibility basics." },
+      { "title": "JavaScript (modern)", "detail": "ES6+, DOM, async/await, modules, error handling." },
+      { "title": "React core", "detail": "Components, state, effects, routing, forms." },
+      { "title": "Next.js + APIs", "detail": "App Router, server/client components, API routes, auth basics." },
+      { "title": "UI polish", "detail": "Tailwind, design systems, animations, performance." },
+      { "title": "Portfolio + deployment", "detail": "3 projects, README, live demos, Vercel/Netlify." }
+    ]
+  },
+  {
+    "id": "backend",
+    "title": "Backend Developer",
+    "keywords": ["backend", "node", "express", "api"],
+    "steps": [
+      { "title": "Node.js fundamentals", "detail": "Event loop, modules, async patterns, logging." },
+      { "title": "Express + REST", "detail": "Routing, controllers, validation, error handling." },
+      { "title": "Databases", "detail": "SQL basics, schema design, indexes, ORMs." },
+      { "title": "Auth + security", "detail": "JWT/sessions, hashing, rate limiting, OWASP basics." },
+      { "title": "Testing + docs", "detail": "Unit/integration tests, OpenAPI/Swagger." },
+      { "title": "Deployment", "detail": "Env vars, Docker basics, CI, monitoring." }
+    ]
+  },
+  {
+    "id": "data",
+    "title": "Data Analyst",
+    "keywords": ["data analyst", "excel", "sql", "power bi", "tableau"],
+    "steps": [
+      { "title": "Excel + data cleaning", "detail": "Filters, pivot tables, cleaning, basic formulas." },
+      { "title": "SQL for analytics", "detail": "SELECT, JOIN, GROUP BY, window functions." },
+      { "title": "Visualization", "detail": "Power BI/Tableau, dashboards, storytelling." },
+      { "title": "Stats basics", "detail": "Distributions, sampling, hypothesis testing." },
+      { "title": "Projects", "detail": "2 dashboards + 1 analysis report with clear insights." }
+    ]
+  },
+  {
+    "id": "uiux",
+    "title": "UI/UX Designer",
+    "keywords": ["ui", "ux", "designer", "figma"],
+    "steps": [
+      { "title": "Design fundamentals", "detail": "Layout, typography, spacing, color, hierarchy." },
+      { "title": "UX process", "detail": "User research, personas, journey maps, wireframes." },
+      { "title": "Figma mastery", "detail": "Components, auto-layout, constraints, prototyping." },
+      { "title": "Design systems", "detail": "Tokens, accessibility, reusable patterns." },
+      { "title": "Portfolio", "detail": "3 case studies: problem → process → outcomes." }
+    ]
+  }
+]
+

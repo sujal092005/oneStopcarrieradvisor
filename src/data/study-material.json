@@ -1,0 +1,50 @@
+{
+  "defaultVideoQueries": ["frontend roadmap", "react hooks explained", "dsa interview questions"],
+  "courses": [
+    {
+      "id": "fcc-js",
+      "platform": "freeCodeCamp",
+      "title": "JavaScript Algorithms and Data Structures",
+      "url": "https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures-v8/"
+    },
+    {
+      "id": "khan-sql",
+      "platform": "Khan Academy",
+      "title": "Intro to SQL",
+      "url": "https://www.khanacademy.org/computing/computer-programming/sql"
+    },
+    {
+      "id": "coursera-interview",
+      "platform": "Coursera",
+      "title": "Interviewing and Resume Writing in English",
+      "url": "https://www.coursera.org/learn/interviewing-and-resume-writing-in-english"
+    },
+    {
+      "id": "gfg-dsa",
+      "platform": "GeeksforGeeks",
+      "title": "DSA Self-Paced Course",
+      "url": "https://www.geeksforgeeks.org/courses/dsa-self-paced"
+    }
+  ],
+  "articles": [
+    {
+      "id": "star",
+      "title": "How to answer behavioral questions using STAR",
+      "description": "A simple structure to deliver crisp, high-impact answers in interviews.",
+      "url": "https://www.themuse.com/advice/star-interview-method"
+    },
+    {
+      "id": "resume",
+      "title": "Resume bullet formula: Action + Tool + Impact",
+      "description": "Turn generic bullets into metrics-driven accomplishments.",
+      "url": "https://www.indeed.com/career-advice/resumes-cover-letters/how-to-write-a-resume"
+    },
+    {
+      "id": "system-design",
+      "title": "System design basics for beginners",
+      "description": "Learn the vocabulary: scalability, latency, caching, and databases.",
+      "url": "https://github.com/donnemartin/system-design-primer"
+    }
+  ]
+}
+

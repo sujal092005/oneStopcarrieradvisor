@@ -1,0 +1,53 @@
+[
+  {
+    "id": "resume",
+    "keywords": ["resume", "cv", "ats", "format"],
+    "answer": "A strong resume is one page (for most students), metrics-first, and tailored. Use a clean ATS-friendly layout: Summary (2 lines) → Skills → Projects → Experience → Education. For each bullet, use: Action + Tool + Impact (numbers)."
+  },
+  {
+    "id": "interview",
+    "keywords": ["interview", "hr", "tell me about yourself", "strength", "weakness"],
+    "answer": "For “Tell me about yourself”: Present → Past → Proof → Plan. 20–30 seconds. End with the role you’re targeting. For strengths: pick 1 skill + 1 example + 1 result. For weaknesses: pick a real one + what you’re doing to improve."
+  },
+  {
+    "id": "dsa",
+    "keywords": ["dsa", "data structures", "algorithms", "leetcode"],
+    "answer": "DSA plan: 1) Arrays/Strings 2) Hashing 3) Two pointers/Sliding window 4) Stack/Queue 5) Linked list 6) Trees/BST 7) Graphs 8) DP basics. Do 20–40 high-quality problems per topic with revision notes."
+  },
+  {
+    "id": "webdev",
+    "keywords": ["web", "frontend", "react", "next", "backend"],
+    "answer": "Web roadmap: HTML/CSS → JS → React → Next.js → API + Auth → DB basics → Deployment. Build 3 portfolio projects: dashboard app, e-commerce, and a real-time chat or tracker."
+  },
+  {
+    "id": "ml",
+    "keywords": ["ml", "machine learning", "ai", "python"],
+    "answer": "ML roadmap: Python → NumPy/Pandas → Linear Algebra basics → ML algorithms (regression, trees) → model evaluation → projects. Aim for 2–3 solid projects and explain trade-offs clearly."
+  },
+  {
+    "id": "career",
+    "keywords": ["career", "confused", "choose", "path"],
+    "answer": "To choose a path quickly: pick 1 domain, set a 30-day experiment, build 1 mini-project, and talk to 2 people in that field. OSCAR can generate a roadmap for any career you type in."
+  },
+  {
+    "id": "study",
+    "keywords": ["study", "focus", "pomodoro", "time management"],
+    "answer": "Try Focus Mode: 25 min work + 5 min break × 4, then 15–20 min break. Write your ‘next 3 actions’ before starting the timer to reduce distractions."
+  },
+  {
+    "id": "projects",
+    "keywords": ["project", "portfolio", "github"],
+    "answer": "Portfolio checklist: clear README, screenshots, live demo link, clean commits, and measurable outcomes. Prefer projects with users: college app, club site, or a tool friends actually use."
+  },
+  {
+    "id": "internship",
+    "keywords": ["internship", "apply", "linkedin", "referral"],
+    "answer": "Internship strategy: 10 targeted applications/day + 2 referral messages/day. Customize your top 10% applications. Track everything in a simple spreadsheet and iterate weekly."
+  },
+  {
+    "id": "softskills",
+    "keywords": ["communication", "soft skills", "confidence"],
+    "answer": "Confidence comes from structure. Use STAR for stories and practice out loud. Record 3 answers/day for a week; you’ll notice immediate improvement."
+  }
+]
+

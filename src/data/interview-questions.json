@@ -1,0 +1,39 @@
+[
+  {
+    "id": "intro",
+    "category": "HR",
+    "question": "Tell me about yourself in 30 seconds.",
+    "keywords": ["present", "past", "project", "role", "impact"]
+  },
+  {
+    "id": "why-role",
+    "category": "HR",
+    "question": "Why do you want this role?",
+    "keywords": ["learning", "impact", "skills", "growth", "value"]
+  },
+  {
+    "id": "project",
+    "category": "Projects",
+    "question": "Pick one project and explain the problem, your solution, and the outcome.",
+    "keywords": ["problem", "solution", "tradeoff", "result", "metrics"]
+  },
+  {
+    "id": "bug",
+    "category": "Technical",
+    "question": "Describe a difficult bug you fixed and how you approached it.",
+    "keywords": ["reproduce", "logs", "isolate", "fix", "test"]
+  },
+  {
+    "id": "team",
+    "category": "Behavioral",
+    "question": "Tell me about a time you handled a conflict in a team.",
+    "keywords": ["listen", "clarify", "align", "resolve", "communication"]
+  },
+  {
+    "id": "weakness",
+    "category": "HR",
+    "question": "What is your biggest weakness?",
+    "keywords": ["improving", "feedback", "plan", "practice", "learning"]
+  }
+]
+
